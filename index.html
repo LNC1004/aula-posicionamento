@@ -18,7 +18,7 @@
                     <a href="">Home</a>
                 </li>
                 <li>
-                    <a href="">Position: static</a>
+                    <a href="">Position: static </a>
                 </li>
                 <li>
                     <a href="">Position: relative</a>
@@ -38,29 +38,57 @@
  <div class="main-container">
     <main>
         <section id="static">
-            <h2>Position: static</h2>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
+            <h2>Position: static (O Padrão)</h2>
+            <p>O que é: É o valor padrão para todos os elementos HTML.
+
+            Comportamento: O elemento segue o fluxo normal do documento (como seria sem CSS de posicionamento).
+
+            Propriedades de Deslocamento: As propriedades top, right, bottom e left não têm efeito em um elemento com position: static.</p>
+            
         </section>
         <section id="relative">
-            <h2>Position: relative</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam aspernatur necessitatibus tempore laboriosam doloremque mollitia tempora vel ipsa veritatis animi libero hic ad, nobis perferendis unde obcaecati quidem fugit! Labore?</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam aspernatur necessitatibus tempore laboriosam doloremque mollitia tempora vel ipsa veritatis animi libero hic ad, nobis perferendis unde obcaecati quidem fugit! Labore?</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam aspernatur necessitatibus tempore laboriosam doloremque mollitia tempora vel ipsa veritatis animi libero hic ad, nobis perferendis unde obcaecati quidem fugit! Labore?</p>
+            <h2>Position: relative (Relativo a Si Mesmo)</h2>
+            <p>O que é: O elemento é posicionado de forma relativa à sua posição original no fluxo normal.
+
+Comportamento:
+
+O elemento permanece no fluxo normal do documento e continua a reservar o espaço que ocuparia originalmente.
+
+As propriedades top, right, bottom e left movem o elemento a partir da sua posição inicial. Por exemplo, top: 20px move o elemento 20 pixels para baixo (a partir do topo de onde ele deveria estar).
+
+Uso Comum: É frequentemente usado para estabelecer um contexto de posicionamento (positioning context) para seus elementos filhos com position: absolute. O elemento pai deve ter position: relative para que o filho absolute se posicione em relação a ele.</p>
+            
         </section>
         <div></div>
         <section id="absolute">
-            <h2>Position: absolute</h2>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
+            <h2>Position: absolute (Absoluto ao Ancestral Posicionado)</h2>
+            <p>O que é: O elemento é removido do fluxo normal do documento. Os outros elementos se comportam como se ele não existisse.
+
+Comportamento:
+
+O elemento se posiciona de forma absoluta em relação ao seu ancestral mais próximo que não seja static (ou seja, um ancestral com position: relative, absolute, fixed ou sticky).
+
+Se nenhum ancestral tiver um posicionamento diferente de static, ele se posiciona em relação ao <html> ou <body> (a viewport, se os elementos raiz não rolarem).
+
+É deslocado usando top, right, bottom e left em relação àquele ancestral.
+
+Uso Comum: Sobrepor um elemento sobre outro (como um ícone em uma imagem) ou criar menus suspensos que se expandem para fora do fluxo normal do documento.</p>
+           
         </section>
         <section id="fixed">
-            <h2>Position: fixed</h2>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere totam tempore ullam commodi, perspiciatis labore repudiandae unde maiores tempora repellat eveniet enim deserunt nemo dicta quasi assumenda est omnis nobis!</p>
+            <h2>Position: fixed (Fixo à Viewport)</h2>
+            <p>O que é: O elemento é removido do fluxo normal do documento.
+
+Comportamento:
+
+O elemento é posicionado de forma absoluta em relação à viewport do navegador (a janela visível).
+
+Ele não se move quando a página é rolada.
+
+É deslocado usando top, right, bottom e left em relação às bordas da viewport.
+
+Uso Comum: Barras de navegação persistentes (cabeçalhos ou rodapés que ficam visíveis o tempo todo), botões "Voltar ao topo" ou caixas de notificação que devem permanecer na tela independentemente da rolagem.</p>
+            
         </section>
     </main>
     
